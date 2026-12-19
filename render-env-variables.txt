@@ -1,0 +1,22 @@
+# حط المتغيرات دي في Render > Environment (مش في ملف .env)
+
+APP_NAME=MyShop
+APP_ENV=production
+APP_DEBUG=false
+APP_KEY=            # ولّده من جهازك: php artisan key:generate --show
+APP_URL=https://اسم-موقعك.onrender.com
+
+LOG_CHANNEL=stderr
+
+# الداتابيز (Neon): انسخ القيم من لوحة Neon
+DB_CONNECTION	pgsql
+DB_HOST	ep-ancient-term-bg84uxkx.c-9.eu-central-1.aws.neon.tech
+DB_PORT	5432
+DB_DATABASE	neondb
+DB_USERNAME	neondb_owner
+DB_PASSWORD	npg_mPCBpWl7hou6
+DB_SSLMODE	require
+
+SESSION_DRIVER=database
+CACHE_STORE=database
+QUEUE_CONNECTION=sync
